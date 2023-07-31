@@ -4,4 +4,4 @@ Ticket Machine is an e-commerce store for buying and selling tickets between use
 
 The following wiki contains information about the requirements and architecture.
 
-_TODO screenshot of client or a logo_
+# _TODO screenshot of client or a logo_
