@@ -5,8 +5,6 @@
 4. As a buyer I want a ticket to be reserved at the beginning of the buying process (for 15 minutes) so that I have enough time to enter my payment information.
 5. As a seller I want to be able to edit already listed tickets.
 
-_TODO_
-
 # Requirements
 ## Client (React application)
 1. User can sign up
