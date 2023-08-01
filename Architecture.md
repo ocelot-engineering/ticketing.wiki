@@ -1,6 +1,13 @@
-_TODO - high level view of components with draw.io_
+# High Level Design
+<img width="703" alt="image" src="https://github.com/ocelot-engineering/ticketing/assets/19709369/61bece71-7185-4939-ae55-78ab80510e2b">
 
-_TODO - add key design decisions_
+***
+- All services will be built with TypeScript and node.
+- All services will use mongo DB expect for the expiration service (which will use Redis)
+- Event bus will be NATS streaming server.
+- Client service will be a React application built with Next.js.
+- A common utilities library will be used to share common functionality and definitions between services. This will be a separate git repo.
+
 
 # Resources
 ## User
