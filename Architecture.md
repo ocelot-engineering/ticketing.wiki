@@ -48,13 +48,13 @@ _TODO - add key design decisions_
 | **payments**   | Handles card payments, cancels order if payment fails, completes order if payment succeeds. |
 
 # Events
-| Name           | Type | Description |
-| -------------- | --- | ---|
-| UserCreated    | User | |
-| UserUpdated    | User | |
-| OrderCreated   | Order | |
-| OrderCancelled | Order | |
-| OrderExpired   | Order | |
-| TicketCreated  | Ticket| |
-| TicketUpdated  | Ticket | |
-| ChargeCreated  | Charge | |
+| Name           | Type   |
+| -------------- | ------ |
+| UserCreated    | User   |
+| UserUpdated    | User   |
+| OrderCreated   | Order  |
+| OrderCancelled | Order  |
+| OrderExpired   | Order  |
+| TicketCreated  | Ticket |
+| TicketUpdated  | Ticket |
+| ChargeCreated  | Charge |
