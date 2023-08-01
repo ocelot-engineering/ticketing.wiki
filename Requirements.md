@@ -6,7 +6,6 @@
 5. As a seller I want to be able to edit already listed tickets.
 
 # Requirements
-## Client (React application)
 1. User can sign up
 2. User can sign in
 3. User can sign out
@@ -16,13 +15,3 @@
 7. User can list a new ticket
 8. User can purchase a ticket
 9. User can see how long until a reserved ticket expires
-
-## Authenticated users
-1. 
-
-## Ticket listing
-1. 
-
-## Orders
-1.
-
