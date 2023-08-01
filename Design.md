@@ -22,7 +22,19 @@ Route: `/api/tickets/`
 | -----------------| ------ | -------------------------------- | ----------------------------- |
 | /api/tickets     | GET    | -                                | Retrieve all existing tickets |
 | /api/tickets/:id | GET    | -                                | Retrieve a single ticket |
-| /api/tickets     | POST   | `{title: string, price: string}` | Create a new ticket |
-| /api/tickets     | PUT    | `{title: string, price: string}` | Update an existing ticket |
+| /api/tickets     | POST   | `{title: string, price: number}` | Create a new ticket |
+| /api/tickets     | PUT    | `{title: string, price: number}` | Update an existing ticket |
 
 - `price` is assumed to be $USD.
+
+***
+
+## Orders
+Responsibility: Creating, updating and paying for orders.
+
+Route: `/api/orders/`
+
+| Route            | Method | Body                             | Description |
+| -----------------| ------ | -------------------------------- | ----------------------------- |
+| /api/orders| GET    | -                                |  |
+
