@@ -37,3 +37,12 @@ _TODO - add key design decisions_
 | stripeRefundId | string           |
 
 > charge status: Created, Failed, Completed
+
+# Services
+| Name           | Responsibilities                                                                            |
+| -------------- | ------------------------------------------------------------------------------------------- |
+| **auth**       | Sign up, sign in and sign out.                                                              |
+| **ticket**     | Ticket creation and editing. Knowing if a ticket can be updated.                            |
+| **order**      | Order creation and editing.                                                                 |
+| **expiration** | Watches order creation and expires them after a certain time (15 mins).                     |
+| **payments**   | Handles card payments, cancels order if payment fails, completes order if payment succeeds. |
