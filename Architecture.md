@@ -46,3 +46,15 @@ _TODO - add key design decisions_
 | **order**      | Order creation and editing.                                                                 |
 | **expiration** | Watches order creation and expires them after a certain time (15 mins).                     |
 | **payments**   | Handles card payments, cancels order if payment fails, completes order if payment succeeds. |
+
+# Events
+| Name           | Type | Description |
+| -------------- | --- | ---|
+| UserCreated    | User | |
+| UserUpdated    | User | |
+| OrderCreated   | Order | |
+| OrderCancelled | Order | |
+| OrderExpired   | Order | |
+| TicketCreated  | Ticket| |
+| TicketUpdated  | Ticket | |
+| ChargeCreated  | Charge | |
