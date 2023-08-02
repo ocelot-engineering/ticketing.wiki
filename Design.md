@@ -34,7 +34,9 @@ Responsibility: Creating, updating and paying for orders.
 
 Route: `/api/orders/`
 
-| Route            | Method | Body                             | Description |
-| -----------------| ------ | -------------------------------- | ----------------------------- |
-| /api/orders| GET    | -                                |  |
-
+| Route           | Method | Body                 | Description                                    |
+| ----------------| ------ | -------------------- | ---------------------------------------------- |
+| /api/orders     | GET    | -                    | Retrieve all active orders for the active user |
+| /api/orders/:id | GET    | -                    | Get details about a specific order             |
+| /api/orders     | POST   | `{ticketId: string}` | Create an order to purchase a specific ticket  |
+| /api/orders/:id | DELETE | -                    | Cancel an order                                |
