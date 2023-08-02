@@ -40,3 +40,9 @@ Route: `/api/orders/`
 | /api/orders/:id | GET    | -                    | Get details about a specific order             |
 | /api/orders     | POST   | `{ticketId: string}` | Create an order to purchase a specific ticket  |
 | /api/orders/:id | DELETE | -                    | Cancel an order                                |
+
+## Expiration
+_TODO_
+
+## Payments
+_TODO_
