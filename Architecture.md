@@ -66,6 +66,6 @@
 | TicketUpdated  | Ticket |
 | ChargeCreated  | Charge |
 
-# Event flow
+# Event Flow
 
-_TODO_
+_TODO - publishers and listeners_
