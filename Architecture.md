@@ -65,3 +65,7 @@
 | TicketCreated  | Ticket |
 | TicketUpdated  | Ticket |
 | ChargeCreated  | Charge |
+
+# Event flow
+
+_TODO_
