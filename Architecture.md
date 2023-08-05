@@ -74,5 +74,11 @@ _TODO - publishers and listeners_
 The client will be a basic [Next.js](https://nextjs.org/) application. Because this project is focused on the backend, the client will be the bare bones of a user interface.
 
 ## Pages
-- Sign in
-- 
+- auth
+  - sign in
+  - sign out
+  - sign up
+- tickets
+  - __TODO__
+- orders
+  - __TODO__
