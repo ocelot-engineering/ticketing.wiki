@@ -67,10 +67,15 @@
 
 # Event Flow
 
-| Event          | Publisher | Listener | Reasons                                                 |
-| -------------- | --------- | -------- | ------------------------------------------------------- |
-| ticket:created | Tickets   | Orders   | Needs to know valid tickets and price.                  |
-| ticket:updated | Tickets   | Orders   | Needs to know price change and if a ticket is reserved. |
+| Event             | Publisher | Listener   | Reasons                                                     |
+| ----------------- | --------- | ---------- | ----------------------------------------------------------- |
+| `ticket:created`  | Tickets   | Orders     | Listener to know valid tickets and price.                   |
+| `ticket:updated`  | Tickets   | Orders     | Listener to know price change and if a ticket is reserved.  |
+| `order:created`   | Orders    | Tickets    | Listener to know when a ticket has been reserved.           |
+| `order:created`   | Orders    | Payments   | Listener to know that an order may be about to be paid for. |
+| `order:created`   | Orders    | Expiration | Listener to start a timer until order expires.              |
+| `order:cancelled` | Orders    | Tickets    | Listener to unreserve a ticket if the order is cancelled.   |
+| `order:cancelled` | Orders    | Payments   | Listener to reject payments if the order is cancelled.      |
 
 
 # Client
