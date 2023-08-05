@@ -8,7 +8,6 @@
 - Client service will be a React application built with Next.js.
 - A common utilities library will be used to share common functionality and definitions between services. This will be a separate git repo.
 
-
 # Resources
 ## User
 | Name     | Type   |
@@ -69,3 +68,11 @@
 # Event Flow
 
 _TODO - publishers and listeners_
+
+# Client
+
+The client will be a basic [Next.js](https://nextjs.org/) application. Because this project is focused on the backend, the client will be the bare bones of a user interface.
+
+## Pages
+- Sign in
+- 
