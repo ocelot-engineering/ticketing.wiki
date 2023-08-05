@@ -67,7 +67,11 @@
 
 # Event Flow
 
-_TODO - publishers and listeners_
+| Event          | Publisher | Listener | Reasons                                                 |
+| -------------- | --------- | -------- | ------------------------------------------------------- |
+| ticket:created | Tickets   | Orders   | Needs to know valid tickets and price.                  |
+| ticket:updated | Tickets   | Orders   | Needs to know price change and if a ticket is reserved. |
+
 
 # Client
 
