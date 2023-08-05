@@ -81,3 +81,8 @@ Below is a non-exhaustive list of the components included within the common modu
 - `requireAuth` throws an error if the user is not authorised to perform an action.
 - `validateRequest` throws a `RequestValidationError` if the request has invalid parameters.
 
+## Publishing the module
+
+The module will be made available via [npm](https://www.npmjs.com/).
+
+`npm run pub` to stage and commit changes, then build and publish the package to npm. While this is not ideal from a git perspective (since it doesn't provide useful commit messages), it is convenient in an efficiency sense. If the project was to increase in size or gain users, then this publication method should be replaced by one that better documents the changes via git.
