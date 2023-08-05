@@ -48,6 +48,7 @@
 # Services
 | Name           | Responsibilities                                                                            |
 | -------------- | ------------------------------------------------------------------------------------------- |
+| **client**     | User interface to the marketplace.                                                          |
 | **auth**       | Sign up, sign in and sign out.                                                              |
 | **ticket**     | Ticket creation and editing. Knowing if a ticket can be updated.                            |
 | **order**      | Order creation and editing.                                                                 |
