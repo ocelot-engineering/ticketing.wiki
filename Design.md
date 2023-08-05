@@ -48,7 +48,6 @@ _TODO_
 _TODO_
 
 # Common Library
-_TODO_
 
 The common library will be hosted in a separate git repo.
 
@@ -56,12 +55,14 @@ The sharing mechanism will be done via NPM, therefore, all shared functions will
 
 Shared elements include:
 
-- Errors - so the services are consistent in their logging.
-- Events - 
+- Errors - so the services are consistent in their errors.
+- Events - so the services are consistent in their events publishing and listening.
 - Middleware - for request validation, error handling and user authorisation.
 
+Below is a non-exhaustive list of the components included within the common module. The purpose for documenting these elements is to illustrate some of the available functionality as well as the type of components that are consider "common".
+
 ## Errors
-- A base class for `CustomError` that all other error classes are built on. Requires a statusCode and error message.
+- A base class for `CustomError` that all other error classes are built on. Requires a `statusCode` and error message.
 - `BadRequestError` statusCode: 400.
 - `DatabaseConnectionError` statusCode: 500.
 - `NotAuthorisedError` statusCode: 401.
@@ -69,6 +70,14 @@ Shared elements include:
 - `RequestValidationError` as a catch all. StatusCode: 400.
 
 ## Events
+- `Subjects` a restricted list of event subjects. E.g. `ticket:created`, `ticket:updated`, etc
+- `Publisher` a base publisher that all publishers extend from. Handles the publishing to the event bus.
+- `Listener` a base listener that all listeners extend from. Handles subscription options configuration and listening.
+- Other events related to the services are put here so services have a source of truth for events. This makes it much safer for services to communicate to one another. E.g. `TicketUpdatedEvent`.
 
 ## Middlewares
+- `currentUser` attaches the information about the signed in user to `req.session` from the JSON web token, making it much easier to check things such as authorisation.
+- `errorHandler` handles all custom errors and ensures a catch all error is returned if the error instance is not `CustomError`.
+- `requireAuth` throws an error if the user is not authorised to perform an action.
+- `validateRequest` throws a `RequestValidationError` if the request has invalid parameters.
 
