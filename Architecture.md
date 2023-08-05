@@ -82,3 +82,16 @@ The client will be a basic [Next.js](https://nextjs.org/) application. Because t
   - __TODO__
 - orders
   - __TODO__
+
+# Infrastructure
+
+- Services will be managed via Kubernetes.
+- There will usually be a deployment for each service and it's associated database.
+- Other deployments include one for the NATS streaming server (event bus) and the Ingress controller.
+
+## Ingress controller
+- The client sends requests to the load balancer.
+- The allows traffic to enter the Kubernetes cluster and passes it onto the Ingress controller.
+- The Ingress controller directs the traffic to the appropriate cluster ip which then gets send to the appropriate pod.
+- The advantage of this, is that the client doesn't have to worry about which service to send traffic to. It is only concerned about the route. Therefore if the backend changes (such as splitting a service into two services), the client doesn't have to change to handle the new backend, only the Ingress controller pod does.
+
